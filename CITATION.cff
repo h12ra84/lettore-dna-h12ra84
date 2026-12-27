@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software."
+title: "Lettore DNA H12RA-84"
+authors:
+  - family-names: Ricatti
+    given-names: Alessandro
+version: 1.0
+date-released: 2026-12-27
